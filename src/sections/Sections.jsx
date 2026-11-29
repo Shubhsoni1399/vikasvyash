@@ -22,7 +22,7 @@ export const Hero = () => (
           शत्रु पर विजय,<br /><em>न्याय</em> और <em className="red">रक्षा</em> का<br />सिद्ध मार्ग
         </h1>
         <p className="hero__text reveal">
-          पं. विकास व्यास द्वारा शास्त्रोक्त विधि से माँ बगलामुखी का सिद्ध हवन एवं अनुष्ठान —
+          पं. विकास भारद्वाज द्वारा शास्त्रोक्त विधि से माँ बगलामुखी का सिद्ध हवन एवं अनुष्ठान —
           शत्रु बाधा, कोर्ट केस, व्यापार और परिवार की हर बाधा का निवारण।
         </p>
         <div className="hero__btns reveal">
@@ -62,7 +62,7 @@ export const Hero = () => (
             <circle cx="200" cy="200" r="14" fill="none" stroke="url(#gold)" strokeWidth="1" />
           </svg>
         </div>
-        <Media src="/images/hero-pandit.png" className="hero__portrait" label="पंडित जी की फोटो" hint="public/images/hero-pandit.png" alt="पं. विकास व्यास" />
+        <Media src="/images/hero-pandit.webp" className="hero__portrait" label="पंडित जी की फोटो" hint="public/images/hero-pandit.webp" alt="पं. विकास भारद्वाज" />
         <div className="hero__badge">
           <span className="hero__badge-ic">🔥</span>
           <span><strong>लाइव हवन</strong><small>वीडियो कॉल पर दर्शन</small></span>
@@ -89,15 +89,15 @@ export const AboutSection = ({ home }) => (
   <section className="section about" id="about">
     <div className="container about__grid">
       <div className="about__media reveal">
-        <Media src="/images/about.jpg" className="about__img ph" label="पंडित जी / मंदिर फोटो" hint="images/about.jpg" alt="पं. विकास व्यास" />
-        <Media src="/images/about-2.jpg" className="about__img about__img--sm ph" label="हवन फोटो" hint="images/about-2.jpg" alt="हवन" />
+        <Media src="/images/about.webp" className="about__img ph" label="पंडित जी / मंदिर फोटो" hint="images/about.jpg" alt="पं. विकास भारद्वाज" />
+        <Media src="/images/about-2.webp" className="about__img about__img--sm ph" label="हवन फोटो" hint="images/about-2.jpg" alt="हवन" />
         <div className="about__exp"><strong><Counter to={15} />+</strong><small>वर्षों की<br />साधना</small></div>
       </div>
       <div className="about__content">
         <Eyebrow left>पंडित जी का परिचय</Eyebrow>
-        <h2 className="title reveal">पं. विकास व्यास — <em>माँ बगलामुखी</em> के उपासक</h2>
+        <h2 className="title reveal">पं. विकास भारद्वाज — <em>माँ बगलामुखी</em> के उपासक</h2>
         <p className="lead reveal">
-          माँ पीताम्बरा की कृपा से पं. विकास व्यास वर्षों से शास्त्रोक्त विधि द्वारा बगलामुखी साधना, हवन एवं
+          माँ पीताम्बरा की कृपा से पं. विकास भारद्वाज वर्षों से शास्त्रोक्त विधि द्वारा बगलामुखी साधना, हवन एवं
           अनुष्ठान संपन्न करा रहे हैं। हर अनुष्ठान भक्त के नाम, गोत्र और संकल्प के साथ पूर्ण श्रद्धा और नियम से किया जाता है।
         </p>
         <ul className="about__list reveal" role="list">
@@ -107,7 +107,7 @@ export const AboutSection = ({ home }) => (
         </ul>
         <div className="about__sign reveal">
           <div>
-            <p className="about__sign-name">पं. विकास व्यास</p>
+            <p className="about__sign-name">पं. विकास भारद्वाज</p>
             <small>माँ बगलामुखी मंदिर, मुख्य पुजारी</small>
           </div>
           {home
@@ -189,7 +189,7 @@ export const BookingSection = () => (
       <SectionHead eyebrow="अनुष्ठान बुकिंग" title={<>बुक करें अपना <em>अनुष्ठान</em></>} />
       <div className="booking__grid">
         <div className="booking__media reveal">
-          <Media src="/images/booking-havan.jpg" className="booking__img ph" label="हवन फोटो" hint="images/booking-havan.jpg" alt="लाइव हवन" />
+          <Media src="/images/booking-havan.webp" className="booking__img ph" label="हवन फोटो" hint="images/booking-havan.jpg" alt="लाइव हवन" />
           <div className="booking__overlay">
             <p className="eyebrow eyebrow--left"><span />लाइव दर्शन</p>
             <h3>घर बैठे देखें आपके नाम का हवन</h3>
@@ -376,7 +376,7 @@ export function Testimonials() {
 export const WhyUs = () => (
   <section className="section why">
     <div className="container">
-      <SectionHead eyebrow="विश्वास का आधार" title={<>क्यों चुनें <em>पं. विकास व्यास</em>?</>} />
+      <SectionHead eyebrow="विश्वास का आधार" title={<>क्यों चुनें <em>पं. विकास भारद्वाज</em>?</>} />
       <div className="why__grid">
         {WHY.map(w => (
           <div className="why__card reveal" key={w.title}>

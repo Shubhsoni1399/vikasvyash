@@ -32,7 +32,7 @@ const Logo = () => (
     <span className="logo__mark"><LogoMark /></span>
     <span className="logo__text">
       <strong>माँ बगलामुखी</strong>
-      <small>पं. विकास व्यास</small>
+      <small>पं. विकास भारद्वाज</small>
     </span>
   </Link>
 );

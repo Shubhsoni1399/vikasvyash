@@ -41,27 +41,29 @@ export const TESTIMONIALS = [
 
 /* images/gallery/1.jpg ... — cat: havan / mandir / bhakt */
 export const GALLERY = [
-  { src: '/images/gallery/1.jpg', cat: 'mandir', tall: true },
-  { src: '/images/gallery/2.jpg', cat: 'havan' },
-  { src: '/images/gallery/3.jpg', cat: 'bhakt' },
-  { src: '/images/gallery/4.jpg', cat: 'havan' },
-  { src: '/images/gallery/5.jpg', cat: 'bhakt' },
-  { src: '/images/gallery/6.jpg', cat: 'mandir', tall: true },
-  { src: '/images/gallery/7.jpg', cat: 'havan' },
-  { src: '/images/gallery/8.jpg', cat: 'bhakt' },
-  { src: '/images/gallery/9.jpg', cat: 'mandir' },
-  { src: '/images/gallery/10.jpg', cat: 'havan' },
-  { src: '/images/gallery/11.jpg', cat: 'bhakt' },
-  { src: '/images/gallery/12.jpg', cat: 'bhakt' }
+  { src: '/images/gallery/1.webp', cat: 'mandir', tall: true },
+  { src: '/images/gallery/2.webp', cat: 'havan' },
+  { src: '/images/gallery/3.webp', cat: 'bhakt' },
+  { src: '/images/gallery/4.webp', cat: 'havan' },
+  { src: '/images/gallery/5.webp', cat: 'bhakt' },
+  { src: '/images/gallery/6.webp', cat: 'mandir', tall: true },
+  { src: '/images/gallery/7.webp', cat: 'havan' },
+  { src: '/images/gallery/8.webp', cat: 'bhakt' },
+  { src: '/images/gallery/9.webp', cat: 'mandir' },
+  { src: '/images/gallery/10.webp', cat: 'havan' },
+  { src: '/images/gallery/11.webp', cat: 'bhakt' },
+  { src: '/images/gallery/12.webp', cat: 'bhakt' },
+  { src: '/images/gallery/13.webp', cat: 'mandir' },
+  { src: '/images/gallery/14.webp', cat: 'havan' }
 ];
 
 /* yt = YouTube video ID (https://youtu.be/XXXX ka XXXX) */
 export const VIDEOS = [
-  { yt: '', thumb: '/images/videos/1.jpg', title: 'माँ बगलामुखी महा हवन', sub: 'शत्रु बाधा निवारण अनुष्ठान', big: true },
-  { yt: '', thumb: '/images/videos/2.jpg', title: 'संध्या आरती', sub: 'मंदिर दर्शन' },
-  { yt: '', thumb: '/images/videos/3.jpg', title: 'कोर्ट केस विजय अनुष्ठान', sub: 'लाइव हवन' },
-  { yt: '', thumb: '/images/videos/4.jpg', title: 'माँ का श्रृंगार', sub: 'विशेष दर्शन' },
-  { yt: '', thumb: '/images/videos/5.jpg', title: 'भक्तों के अनुभव', sub: 'साक्षात्कार' }
+  { yt: '', thumb: '/images/videos/1.webp', title: 'माँ बगलामुखी महा हवन', sub: 'शत्रु बाधा निवारण अनुष्ठान', big: true },
+  { yt: '', thumb: '/images/videos/2.webp', title: 'संध्या आरती', sub: 'मंदिर दर्शन' },
+  { yt: '', thumb: '/images/videos/3.webp', title: 'कोर्ट केस विजय अनुष्ठान', sub: 'लाइव हवन' },
+  { yt: '', thumb: '/images/videos/4.webp', title: 'माँ का श्रृंगार', sub: 'विशेष दर्शन' },
+  { yt: '', thumb: '/images/videos/5.webp', title: 'भक्तों के अनुभव', sub: 'साक्षात्कार' }
 ];
 
 export const MARQUEE = ['शत्रु बाधा निवारण', 'कोर्ट केस विजय', 'व्यापार वृद्धि', 'राजनीतिक सफलता', 'रक्षा अनुष्ठान', 'ग्रह दोष शांति', 'पारिवारिक सुख-शांति'];

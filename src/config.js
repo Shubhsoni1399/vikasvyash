@@ -3,10 +3,10 @@
    ========================================================= */
 export const CONFIG = {
   notifyEmail: 'shubhsoni1399@gmail.com',   // form submit hone par details is mail par (FormSubmit.co)
-  phone: '918305986994',                    // country code ke saath, bina + / space
-  phoneDisplay: '+91 8305986994',
-  whatsapp: '918305986994',                 // Pandit ji ka WhatsApp number
-  email: 'info@mabaglamukhi.co',
+  phone: '918109272743',                    // country code ke saath, bina + / space
+  phoneDisplay: '+91 8109272743',
+  whatsapp: '918109272743',                 // Pandit ji ka WhatsApp number
+  email: 'mabaglamukhipanditvikasvyas@gmail.com',
   upiId: 'vikasvyas@upi',
   upiName: 'Pandit Vikas Vyas',
   address: 'माँ बगलामुखी मंदिर, (पूरा पता यहाँ लिखें)',

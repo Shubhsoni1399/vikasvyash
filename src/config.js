@@ -2,6 +2,9 @@
    ⚙️ CONFIG — sirf yahan apni details badlein
    ========================================================= */
 export const CONFIG = {
+  siteUrl: 'https://mabaglamukhipuja.com',  // website ka domain (SEO / canonical / sitemap)
+  siteName: 'माँ बगलामुखी पूजा — पं. विकास भारद्वाज',
+  ogImage: '/images/hero-pandit.webp',      // WhatsApp / Facebook share photo (1200x630 jpg best)
   notifyEmail: 'shubhsoni1399@gmail.com',   // form submit hone par details is mail par (FormSubmit.co)
   phone: '918109272743',                    // country code ke saath, bina + / space
   phoneDisplay: '+91 8109272743',

@@ -20,12 +20,12 @@ ${line}
 ${rows}
 ${line}
 🕐 ${nowIST()}
-🌐 mabaglamukhi.co`;
+🌐 mabaglamukhipuja.com`;
 };
 
 export const sendMail = (meta, data) => {
   const body = new URLSearchParams();
-  body.append('_subject', `${meta.icon} ${meta.form} — ${data['नाम'] || ''} (${data['मोबाइल'] || ''}) | mabaglamukhi.co`);
+  body.append('_subject', `${meta.icon} ${meta.form} — ${data['नाम'] || ''} (${data['मोबाइल'] || ''}) | mabaglamukhipuja.com`);
   body.append('_template', 'table');
   body.append('_captcha', 'false');
   if (data['ईमेल']) body.append('_replyto', data['ईमेल']);

@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import useMeta from '../hooks/useMeta';
+import { SEO, faqSchema, blogSchema } from '../data/seo';
 import { CONFIG, WA_DEFAULT } from '../config';
 import { MANTRA_FULL } from '../data/site';
 import { BLOGS, BLOG_CATS, getBlog, blogCover } from '../data/blogs';
@@ -16,8 +17,7 @@ import { PostCard, PostFeatured, PostMeta, ArticleBody, catLabel } from '../sect
 
 /* ================= HOME ================= */
 export function Home() {
-  useMeta('माँ बगलामुखी — पं. विकास भारद्वाज | सिद्ध हवन, अनुष्ठान एवं पूजा',
-    'पं. विकास भारद्वाज द्वारा माँ बगलामुखी सिद्ध हवन एवं अनुष्ठान — शत्रु बाधा निवारण, कोर्ट केस विजय, व्यापार वृद्धि और रक्षा अनुष्ठान।');
+  useMeta(SEO.home.title, SEO.home.description);
   return (
     <>
       <Hero /><Marquee /><AboutSection home /><ServicesGrid more /><Process /><BookingSection />
@@ -35,7 +35,7 @@ const JOURNEY = [
   ['वर्तमान', 'भक्तों की सेवा', 'देश-विदेश के हजारों भक्तों के लिए मंदिर में एवं ऑनलाइन सिद्ध अनुष्ठान का संचालन।']
 ];
 export function About() {
-  useMeta('परिचय — पं. विकास भारद्वाज | माँ बगलामुखी', 'पं. विकास भारद्वाज — माँ बगलामुखी के उपासक। साधना यात्रा, अनुष्ठान विधि और भक्तों के अनुभव।');
+  useMeta(SEO.about.title, SEO.about.description);
   return (
     <>
       <PageHero title={<>पं. विकास भारद्वाज — <em>परिचय</em></>} sub="माँ पीताम्बरा की कृपा से वर्षों की साधना, शास्त्रोक्त विधि और भक्तों की निःस्वार्थ सेवा।" crumbs={[{ label: 'परिचय' }]} />
@@ -65,7 +65,7 @@ export function About() {
 
 /* ================= SERVICES ================= */
 export function Services() {
-  useMeta('सेवाएं — माँ बगलामुखी सिद्ध अनुष्ठान | पं. विकास भारद्वाज', 'शत्रु बाधा निवारण, कोर्ट केस विजय, व्यापार वृद्धि, रक्षा अनुष्ठान, ग्रह दोष शांति — सभी सिद्ध अनुष्ठान।');
+  useMeta(SEO.services.title, SEO.services.description);
   return (
     <>
       <PageHero title={<>माँ बगलामुखी <em>सिद्ध अनुष्ठान</em></>} sub="हर समस्या के लिए अलग विधि, अलग संकल्प — आपकी आवश्यकता के अनुसार अनुष्ठान चुनें।" crumbs={[{ label: 'सेवाएं' }]} />
@@ -76,7 +76,7 @@ export function Services() {
 
 /* ================= BOOKING ================= */
 export function Booking() {
-  useMeta('अनुष्ठान बुकिंग — माँ बगलामुखी | पं. विकास भारद्वाज', 'माँ बगलामुखी अनुष्ठान ऑनलाइन बुक करें — लाइव वीडियो कॉल पर हवन दर्शन या मंदिर में पूजा।');
+  useMeta(SEO.booking.title, SEO.booking.description);
   return (
     <>
       <PageHero title={<>बुक करें अपना <em>अनुष्ठान</em></>} sub="फॉर्म भरें — पंडित जी की टीम 24 घंटे में आपसे संपर्क कर मुहूर्त एवं विधि बताएगी।" crumbs={[{ label: 'बुकिंग' }]} />
@@ -87,7 +87,7 @@ export function Booking() {
 
 /* ================= GALLERY ================= */
 export function Gallery() {
-  useMeta('गैलरी — माँ बगलामुखी मंदिर, हवन एवं अनुष्ठान', 'माँ बगलामुखी मंदिर, सिद्ध हवन, अनुष्ठान और भक्तों की फोटो एवं वीडियो गैलरी।');
+  useMeta(SEO.gallery.title, SEO.gallery.description);
   return (
     <>
       <PageHero title={<>फोटो एवं <em>वीडियो गैलरी</em></>} sub="मंदिर दर्शन, सिद्ध हवन और भक्तों के पावन क्षण।" crumbs={[{ label: 'गैलरी' }]} />
@@ -98,7 +98,7 @@ export function Gallery() {
 
 /* ================= FAQ ================= */
 export function Faq() {
-  useMeta('प्रश्न-उत्तर (FAQ) — माँ बगलामुखी अनुष्ठान', 'अनुष्ठान, ऑनलाइन हवन, बुकिंग, भुगतान और प्रसाद से जुड़े सभी प्रश्नों के उत्तर।');
+  useMeta(SEO.faq.title, SEO.faq.description, { schema: faqSchema() });
   return (
     <>
       <PageHero title={<>अक्सर पूछे जाने वाले <em>प्रश्न</em></>} sub="अनुष्ठान, बुकिंग, ऑनलाइन हवन और भुगतान से जुड़े आपके सभी प्रश्नों के उत्तर।" crumbs={[{ label: 'प्रश्न' }]} />
@@ -109,7 +109,7 @@ export function Faq() {
 
 /* ================= CONTACT ================= */
 export function Contact() {
-  useMeta('संपर्क करें — पं. विकास भारद्वाज | माँ बगलामुखी', 'पं. विकास भारद्वाज से संपर्क करें — फोन, WhatsApp, ईमेल या संदेश भेजें।');
+  useMeta(SEO.contact.title, SEO.contact.description);
   return (
     <>
       <PageHero title={<><em>संपर्क</em> करें</>} sub="अनुष्ठान, परामर्श या किसी भी जानकारी के लिए हमसे जुड़ें।" crumbs={[{ label: 'संपर्क' }]} />
@@ -120,7 +120,7 @@ export function Contact() {
 
 /* ================= BLOG LIST ================= */
 export function Blog() {
-  useMeta('ब्लॉग — माँ बगलामुखी, अनुष्ठान एवं ज्योतिष लेख', 'माँ बगलामुखी, अनुष्ठान, बगलामुखी जयंती, हवन और ज्योतिष से जुड़े आध्यात्मिक लेख।');
+  useMeta(SEO.blog.title, SEO.blog.description);
   const [cat, setCat] = useState('all');
   const [q, setQ] = useState('');
   const [featured, ...rest] = BLOGS;
@@ -159,7 +159,7 @@ export function Blog() {
 export function BlogPost() {
   const { slug } = useParams();
   const b = getBlog(slug);
-  useMeta(b ? `${b.title} | ब्लॉग — माँ बगलामुखी` : 'लेख नहीं मिला', b?.excerpt);
+  useMeta(b ? b.title : SEO.notFound.title, b?.excerpt, b ? { type: 'article', schema: blogSchema(b) } : { noindex: true });
   if (!b) return <NotFound />;
 
   const toc = b.content.filter(x => x.h2);
@@ -237,7 +237,7 @@ export function BlogPost() {
 
 /* ================= 404 ================= */
 export function NotFound() {
-  useMeta('पेज नहीं मिला — माँ बगलामुखी', '');
+  useMeta(SEO.notFound.title, SEO.notFound.description, { noindex: true });
   return (
     <>
       <PageHero title={<>पेज <em>नहीं मिला</em></>} sub="आप जो पेज ढूँढ रहे हैं वह उपलब्ध नहीं है।" crumbs={[{ label: '404' }]} />

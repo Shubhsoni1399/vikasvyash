@@ -166,3 +166,11 @@ export const BLOGS = [
 
 export const getBlog = slug => BLOGS.find(b => b.slug === slug);
 export const blogCover = b => `/images/blog/${b.slug}.jpg`;
+
+/* '20 नवंबर 2026' -> '2026-11-20' (SEO schema / sitemap ke liye) */
+const HI_MONTHS = ['जनवरी', 'फरवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
+export const blogIsoDate = date => {
+  const [d, mon, y] = date.split(' ');
+  const m = HI_MONTHS.indexOf(mon) + 1;
+  return m ? `${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}` : undefined;
+};

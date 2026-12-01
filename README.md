@@ -1,4 +1,4 @@
-# माँ बगलामुखी — mabaglamukhi.co (React)
+# माँ बगलामुखी — mabaglamukhipuja.com (React)
 
 React + Vite + React Router. Header, footer, translator, forms — sab pages par same.
 

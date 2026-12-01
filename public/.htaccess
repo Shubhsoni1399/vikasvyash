@@ -1,8 +1,19 @@
-# Hostinger / cPanel (Apache) — React Router ke liye: har URL index.html par
+# Hostinger / cPanel (Apache) — pre-rendered pages + React Router
+<IfModule mod_dir.c>
+  # /blog jaise URL par folder ki wajah se "/blog/" redirect na ho
+  DirectorySlash Off
+</IfModule>
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
   RewriteRule ^index\.html$ - [L]
+
+  # Pre-rendered page: /about -> about.html, /blog/xyz -> blog/xyz.html
+  RewriteCond %{REQUEST_FILENAME}.html -f
+  RewriteRule ^(.+?)/?$ $1.html [L]
+
+  # Baaki sab URL -> index.html (React Router)
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_FILENAME} !-d
   RewriteRule . /index.html [L]

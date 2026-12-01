@@ -176,7 +176,7 @@ const Footer = () => (
     <div className="footer__bottom">
       <div className="container footer__bottom-inner">
         <p>© {new Date().getFullYear()} mabaglamukhi.co — सर्वाधिकार सुरक्षित।</p>
-        <p>Designed &amp; Developed by <a href="#">Digital Whopper</a></p>
+        <p>Designed &amp; Developed by <a href="#">Shubham Soni</a></p>
       </div>
     </div>
   </footer>

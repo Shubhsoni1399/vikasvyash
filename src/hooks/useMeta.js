@@ -13,9 +13,10 @@ const abs = path => (path?.startsWith('http') ? path : `${CONFIG.siteUrl}${path 
 
 /* Har page ka SEO: title, description, canonical, Open Graph, Twitter, robots, JSON-LD
    opts: { image, type ('website' | 'article'), noindex, schema (object | array) } */
-export default function useMeta(rawTitle, description, opts = {}) {
+export default function useMeta(rawTitle, rawDescription, opts = {}) {
   const { pathname } = useLocation();
   const title = withBrand(rawTitle);
+  const description = withBrand(rawDescription);
   const { image, type = 'website', noindex = false, schema } = opts;
   const schemaStr = schema ? JSON.stringify(schema) : '';
 

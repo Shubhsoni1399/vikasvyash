@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mabaglamukhipuja.com/sitemap.xml
+Sitemap: https://www.mabaglamukhipuja.com/sitemap.xml

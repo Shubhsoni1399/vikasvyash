@@ -4,7 +4,7 @@ import fs from 'node:fs'
 import { BLOGS, blogIsoDate } from './src/data/blogs.js'
 import { STATIC_ROUTES } from './src/data/seo.js'
 
-const SITE_URL = 'https://mabaglamukhipuja.com'
+const SITE_URL = 'https://www.mabaglamukhipuja.com'
 
 /* Build ke time public/sitemap.xml + public/robots.txt apne-aap update hote hain (phir dist/ me copy).
    Pages ki list src/data/seo.js (STATIC_ROUTES) se aati hai; blogs apne-aap aate hain. */

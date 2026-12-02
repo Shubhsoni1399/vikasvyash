@@ -1,4 +1,24 @@
+# Sabhi search engines ko poori site crawl karne ki ijazat
 User-agent: *
 Allow: /
+Disallow: /admin
+Disallow: /api/
 
+# AI search crawlers (ChatGPT, Gemini, Perplexity, Claude) ko bhi allow
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Sitemap
 Sitemap: https://www.mabaglamukhipuja.com/sitemap.xml

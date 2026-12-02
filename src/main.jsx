@@ -4,11 +4,11 @@ import { BrowserRouter } from 'react-router-dom';
 import App from './App';
 import './styles/style.css';
 import { initTranslate, patchDomForTranslate } from './utils/translate';
-import { enableProtection } from './utils/protect';
+// import { enableProtection } from './utils/protect';
 
 patchDomForTranslate();   // Google Translate + React crash fix
 initTranslate();      // Hindi ⇄ English
-enableProtection();
+// enableProtection();
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>

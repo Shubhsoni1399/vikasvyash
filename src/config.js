@@ -12,7 +12,7 @@ export const CONFIG = {
   email: 'mabaglamukhipanditvikasvyas@gmail.com',
   upiId: 'vikasvyas@upi',
   upiName: 'Pandit Vikas Vyas',
-  address: 'माँ बगलामुखी मंदिर, (पूरा पता यहाँ लिखें)',
+  address: 'माँ बगलामुखी मंदिर, माँ बगलामुखी मंदिर प्रांगण, नलखेड़ा, पिन कोड – 465445, जिला आगर मालवा, मध्य प्रदेश। Office Name पंडित विकास भारद्वाज',
   mapLink: 'https://maps.google.com/?q=Maa+Baglamukhi+Mandir',
   mapEmbed: 'https://www.google.com/maps?q=Maa+Baglamukhi+Mandir&output=embed',
   youtube: 'https://www.youtube.com/',

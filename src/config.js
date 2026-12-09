@@ -16,7 +16,7 @@ export const CONFIG = {
   mapLink: 'https://maps.google.com/?q=Maa+Baglamukhi+Mandir',
   mapEmbed: 'https://www.google.com/maps?q=Maa+Baglamukhi+Mandir&output=embed',
   youtube: 'https://www.youtube.com/',
-  instagram: 'https://www.instagram.com/',
+  instagram: 'https://www.instagram.com/pt_vikas_maharaj?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==',
   facebook: 'https://www.facebook.com/',
   showDaan: false                            // true karne par Home par Daan section dikhega
 };

@@ -186,7 +186,7 @@ export const Process = () => (
 export const BookingSection = () => (
   <section className="section booking" id="booking">
     <div className="container">
-      <SectionHead eyebrow="अनुष्ठान बुकिंग" title={<>बुक करें अपना <em>अनुष्ठान</em></>} />
+      <SectionHead eyebrow="अनुष्ठान बुकिंग" title={<>नलखेड़ा में बगलामुखी <em>हवन बुक करें</em></>} />
       <div className="booking__grid">
         <div className="booking__media reveal">
           <Media src="/images/booking-havan.webp" className="booking__img ph" label="हवन फोटो" hint="images/booking-havan.jpg" alt="नलखेड़ा में बगलामुखी हवन, लाइव वीडियो के साथ" />

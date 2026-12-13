@@ -1008,7 +1008,7 @@ font { background: transparent !important; }
 .article__share { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; margin-top: 40px; padding-top: 26px; border-top: 1px solid var(--line); }
 .article__share span { color: var(--muted); margin-right: 4px; }
 .sidebar { position: sticky; top: calc(var(--header-h) + 20px); display: grid; gap: 22px; }
-.widget { padding: 26px; border-radius: var(--radius-lg); border: 1px solid var(--line); background: var(--card); }
+.widget { padding: 26px; border-radius: var(--radius-lg); border: 1px solid var(--line); background: var(--card); z-index: 1; }
 .widget h3 { font-size: 20px; margin-bottom: 16px; color: var(--yellow); }
 .widget ul { display: grid; gap: 12px; }
 .widget li a { display: flex; gap: 12px; align-items: center; font-size: 15px; color: var(--text); line-height: 1.45; transition: color .2s; }

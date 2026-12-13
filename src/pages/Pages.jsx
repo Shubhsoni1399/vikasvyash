@@ -38,7 +38,7 @@ export function About() {
   useMeta(SEO.about.title, SEO.about.description);
   return (
     <>
-      <PageHero title={<>पं. विकास भारद्वाज — <em>परिचय</em></>} sub="माँ पीताम्बरा की कृपा से वर्षों की साधना, शास्त्रोक्त विधि और भक्तों की निःस्वार्थ सेवा।" crumbs={[{ label: 'परिचय' }]} />
+      <PageHero title={<>पं. विकास भारद्वाज, बगलामुखी पंडित नलखेड़ा — <em>परिचय</em></>} sub="नलखेड़ा के माँ बगलामुखी मंदिर में वर्षों की साधना, शास्त्रोक्त विधि और भक्तों की निस्वार्थ सेवा।" crumbs={[{ label: 'परिचय' }]} />
       <AboutSection />
       <section className="section">
         <div className="container">

@@ -22,7 +22,7 @@ export const Hero = () => (
           शत्रु पर विजय,<br /><em>न्याय</em> और <em className="red">रक्षा</em> का<br />सिद्ध मार्ग
         </h1>
         <p className="hero__text reveal">
-          पं. विकास भारद्वाज द्वारा शास्त्रोक्त विधि से माँ बगलामुखी का सिद्ध हवन एवं अनुष्ठान —
+          नलखेड़ा में पं. विकास भारद्वाज द्वारा शास्त्रोक्त विधि से माँ बगलामुखी का सिद्ध हवन एवं अनुष्ठान, ऑनलाइन और मंदिर में —
           शत्रु बाधा, कोर्ट केस, व्यापार और परिवार की हर बाधा का निवारण।
         </p>
         <div className="hero__btns reveal">
@@ -89,7 +89,7 @@ export const AboutSection = ({ home }) => (
   <section className="section about" id="about">
     <div className="container about__grid">
       <div className="about__media reveal">
-        <Media src="/images/about.webp" className="about__img ph" label="पंडित जी / मंदिर फोटो" hint="images/about.jpg" alt="पं. विकास भारद्वाज" />
+        <Media src="/images/about.webp" className="about__img ph" label="पंडित जी / मंदिर फोटो" hint="images/about.jpg" alt="पं. विकास भारद्वाज, नलखेड़ा बगलामुखी मंदिर में पूजा करते हुए" />
         <Media src="/images/about-2.webp" className="about__img about__img--sm ph" label="हवन फोटो" hint="images/about-2.jpg" alt="हवन" />
         <div className="about__exp"><strong><Counter to={15} />+</strong><small>वर्षों की<br />साधना</small></div>
       </div>

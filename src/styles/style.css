@@ -198,7 +198,7 @@ svg.ic-fill { fill: currentColor; stroke: none; }
 .eyebrow--left span:first-child { display: block; }
 
 .title { font-size: clamp(32px, 4.4vw, 52px); }
-.title em, .hero__title em { font-style: normal; background: var(--grad-gold); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.title em, .hero__title em { font-style: normal; background: var(--grad-gold); -webkit-background-clip: text; background-clip: text; color: transparent; padding: 0.18em 0.08em 0.1em; margin: -0.18em -0.08em -0.1em; }
 .hero__title em.red { background: var(--grad-red); -webkit-background-clip: text; background-clip: text; }
 .lead { color: var(--muted); font-size: 18px; }
 

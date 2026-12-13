@@ -123,7 +123,7 @@ export const AboutSection = ({ home }) => (
 export const ServicesGrid = ({ more }) => (
   <section className="section services" id="services">
     <div className="container">
-      <SectionHead eyebrow="हमारी सेवाएं" title={<>माँ बगलामुखी <em>सिद्ध अनुष्ठान</em></>}
+      <SectionHead eyebrow="हमारी सेवाएं" title={<>माँ बगलामुखी सिद्ध अनुष्ठान <em>नलखेड़ा</em></>}
         text="हर समस्या के लिए अलग विधि, अलग संकल्प — आपकी आवश्यकता के अनुसार अनुष्ठान चुनें।" />
       <div className="services__grid">
         {SERVICES.map(s => (

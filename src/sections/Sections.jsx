@@ -17,14 +17,30 @@ export const Hero = () => (
     <div className="hero__glow" aria-hidden="true" />
     <div className="container hero__inner">
       <div className="hero__content">
-        <Eyebrow>माँ बगलामुखी सिद्ध अनुष्ठान</Eyebrow>
-        <h1 className="hero__title reveal">
+        <Eyebrow>माँ बगलामुखी सिद्ध अनुष्ठान, नलखेड़ा</Eyebrow>
+        {/* <h1 className="hero__title reveal">
           शत्रु पर विजय,<br /><em>न्याय</em> और <em className="red">रक्षा</em> का<br />सिद्ध मार्ग
         </h1>
         <p className="hero__text reveal">
           नलखेड़ा में पं. विकास भारद्वाज द्वारा शास्त्रोक्त विधि से माँ बगलामुखी का सिद्ध हवन एवं अनुष्ठान, ऑनलाइन और मंदिर में —
           शत्रु बाधा, कोर्ट केस, व्यापार और परिवार की हर बाधा का निवारण।
-        </p>
+        </p> */}
+
+<h1 className="hero__title reveal">
+  माँ बगलामुखी पूजा,<br />
+  <em>हवन एवं अनुष्ठान,</em>{' '}
+  <em className="red">नलखेड़ा</em>
+</h1>
+
+<p className="hero__tagline reveal">
+  शत्रु पर विजय, <em>न्याय</em> और <em className="red">रक्षा</em> का सिद्ध मार्ग
+</p>
+
+<p className="hero__text reveal">
+  नलखेड़ा में पं. विकास भारद्वाज द्वारा शास्त्रोक्त विधि से माँ बगलामुखी का सिद्ध हवन एवं अनुष्ठान, ऑनलाइन और मंदिर में —
+  शत्रु बाधा, कोर्ट केस, व्यापार और परिवार की हर बाधा का निवारण।
+</p>
+
         <div className="hero__btns reveal">
           <Link to="/booking" className="btn btn--primary btn--lg">अनुष्ठान बुक करें <ArrowIcon /></Link>
           <a href={WA_DEFAULT} target="_blank" rel="noopener noreferrer" className="btn btn--ghost btn--lg"><WaFillIcon /> पंडित जी से बात करें</a>
@@ -108,7 +124,7 @@ export const AboutSection = ({ home }) => (
         <div className="about__sign reveal">
           <div>
             <p className="about__sign-name">पं. विकास भारद्वाज</p>
-            <small>माँ बगलामुखी मंदिर, मुख्य पुजारी</small>
+            <small>माँ बगलामुखी मंदिर, ट्रस्ट अधिकृत तीर्थ पुरोहित पंडित</small>
           </div>
           {home
             ? <Link to="/about" className="btn btn--outline">पूरा परिचय पढ़ें</Link>
@@ -376,7 +392,7 @@ export function Testimonials() {
 export const WhyUs = () => (
   <section className="section why">
     <div className="container">
-      <SectionHead eyebrow="विश्वास का आधार" title={<>क्यों चुनें <em>पं. विकास भारद्वाज</em>?</>} />
+      <SectionHead eyebrow="विश्वास का आधार" title={<>बगलामुखी पंडित नलखेड़ा: <em>पं. विकास भारद्वाज ही क्यों?</em>?</>} />
       <div className="why__grid">
         {WHY.map(w => (
           <div className="why__card reveal" key={w.title}>

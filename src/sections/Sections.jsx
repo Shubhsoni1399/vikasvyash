@@ -123,7 +123,7 @@ export const AboutSection = ({ home }) => (
 export const ServicesGrid = ({ more }) => (
   <section className="section services" id="services">
     <div className="container">
-      <SectionHead eyebrow="हमारी सेवाएं" title={<>माँ बगलामुखी सिद्ध अनुष्ठान <em>नलखेड़ा</em></>}
+      <SectionHead eyebrow="हमारी सेवाएं" title={<>माँ बगलामुखी <em>सिद्ध अनुष्ठान</em></>}
         text="हर समस्या के लिए अलग विधि, अलग संकल्प — आपकी आवश्यकता के अनुसार अनुष्ठान चुनें।" />
       <div className="services__grid">
         {SERVICES.map(s => (
@@ -189,7 +189,7 @@ export const BookingSection = () => (
       <SectionHead eyebrow="अनुष्ठान बुकिंग" title={<>बुक करें अपना <em>अनुष्ठान</em></>} />
       <div className="booking__grid">
         <div className="booking__media reveal">
-          <Media src="/images/booking-havan.webp" className="booking__img ph" label="हवन फोटो" hint="images/booking-havan.jpg" alt="लाइव हवन" />
+          <Media src="/images/booking-havan.webp" className="booking__img ph" label="हवन फोटो" hint="images/booking-havan.jpg" alt="नलखेड़ा में बगलामुखी हवन, लाइव वीडियो के साथ" />
           <div className="booking__overlay">
             <p className="eyebrow eyebrow--left"><span />लाइव दर्शन</p>
             <h3>घर बैठे देखें आपके नाम का हवन</h3>

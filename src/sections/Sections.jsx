@@ -62,7 +62,7 @@ export const Hero = () => (
             <circle cx="200" cy="200" r="14" fill="none" stroke="url(#gold)" strokeWidth="1" />
           </svg>
         </div>
-        <Media src="/images/hero-pandit.webp" className="hero__portrait" label="पंडित जी की फोटो" hint="public/images/Vikas-Bhardwaj.webp" alt="पं. विकास भारद्वाज" />
+        <Media src="/images/Vikas-Bhardwaj.webp" className="hero__portrait" label="पंडित जी की फोटो" hint="public/images/Vikas-Bhardwaj.webp" alt="पं. विकास भारद्वाज" />
         <div className="hero__badge">
           <span className="hero__badge-ic">🔥</span>
           <span><strong>लाइव हवन</strong><small>वीडियो कॉल पर दर्शन</small></span>

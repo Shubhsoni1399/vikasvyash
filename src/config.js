@@ -15,7 +15,7 @@ export const CONFIG = {
   address: 'माँ बगलामुखी मंदिर प्रांगण, नलखेड़ा आगर मालवा, पिन कोड – 465445, जिला आगर मालवा, मध्य प्रदेश। कार्यालय पंडित विकास भारद्वाज',
   mapLink: 'https://maps.google.com/?q=Maa+Baglamukhi+Mandir',
   mapEmbed: 'https://www.google.com/maps?q=Maa+Baglamukhi+Mandir&output=embed',
-  youtube: 'https://www.youtube.com/',
+  youtube: 'https://youtube.com/@ptvikasmaharaj-c8d?si=K0uyUJ7oaVCszUSv',
   instagram: 'https://www.instagram.com/pt_vikas_maharaj?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==',
   facebook: 'https://www.facebook.com/share/1A1dftvKXL/',
   showDaan: false                            // true karne par Home par Daan section dikhega

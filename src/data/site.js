@@ -41,20 +41,21 @@ export const TESTIMONIALS = [
 
 /* images/gallery/1.jpg ... — cat: havan / mandir / bhakt */
 export const GALLERY = [
-  { src: '/images/gallery/1.webp', cat: 'mandir', tall: true },
+  { src: '/images/gallery/3.webp', cat: 'havan' },
+  { src: '/images/gallery/image(20261227-111506).webp', cat: 'mandir' },
+  { src: '/images/gallery/5(3).webp', cat: 'bhakt' },
+  { src: '/images/gallery/7.webp', cat: 'mandir' },
   { src: '/images/gallery/2.webp', cat: 'havan' },
-  { src: '/images/gallery/3.webp', cat: 'bhakt' },
-  { src: '/images/gallery/4.webp', cat: 'havan' },
-  { src: '/images/gallery/5.webp', cat: 'bhakt' },
-  { src: '/images/gallery/6.webp', cat: 'mandir', tall: true },
-  { src: '/images/gallery/7.webp', cat: 'havan' },
-  { src: '/images/gallery/8.webp', cat: 'bhakt' },
-  { src: '/images/gallery/9.webp', cat: 'mandir' },
-  { src: '/images/gallery/10.webp', cat: 'havan' },
-  { src: '/images/gallery/11.webp', cat: 'bhakt' },
-  { src: '/images/gallery/12.webp', cat: 'bhakt' },
-  { src: '/images/gallery/13.webp', cat: 'mandir' },
-  { src: '/images/gallery/14.webp', cat: 'havan' }
+  { src: '/images/gallery/6.webp', cat: 'mandir' },
+  { src: '/images/gallery/8.webp', cat: 'havan' },
+  { src: '/images/gallery/IMG_20261209_161041_475 (1).webp', cat: 'bhakt' },
+  { src: '/images/gallery/IMG_20261209_161041_975 (1).webp', cat: 'bhakt' },
+  { src: '/images/gallery/IMG_20261209_161041_695 (1).webp', cat: 'havan' },
+  { src: '/images/gallery/IMG_20261209_161042_227 (1).webp', cat: 'havan' },
+  { src: '/images/gallery/IMG_20261209_161042_084 (1).webp', cat: 'havan' },
+  { src: '/images/gallery/IMG_20261209_161041_469 (1).webp', cat: 'havan' },
+  { src: '/images/gallery/IMG_20261209_161041_720 (1).webp', cat: 'havan' },
+  { src: '/images/gallery/IMG_20261209_161042_155 (2).webp', cat: 'havan' }
 ];
 
 /* yt = YouTube video ID (https://youtu.be/XXXX ka XXXX) */

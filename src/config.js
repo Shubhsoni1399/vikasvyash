@@ -18,6 +18,7 @@ export const CONFIG = {
   youtube: 'https://youtube.com/@ptvikasmaharaj-c8d?si=K0uyUJ7oaVCszUSv',
   instagram: 'https://www.instagram.com/pt_vikas_maharaj?utm_source=ig_web_button_share_sheet&knvt=ZDNlZDc0MzIxNw==',
   facebook: 'https://www.facebook.com/share/1A1dftvKXL/',
+  gaId: 'G-GHTYRN3KKW',                     // Google Analytics 4 Measurement ID
   showDaan: false                            // true karne par Home par Daan section dikhega
 };
 
